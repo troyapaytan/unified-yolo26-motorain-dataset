@@ -1,0 +1,6 @@
+train: train/images
+val: val/images
+test: test/images
+
+nc: 4
+names: ['rider_full_face', 'rider_half_face', 'rider_helmet_invalid', 'rider_no_helmet']  
